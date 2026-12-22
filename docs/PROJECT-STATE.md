@@ -2,12 +2,12 @@
 
 Updated: 2026-12-22
 
-## GitHub release preparation
+## GitHub release
 
-- CI uses a supported macOS image, discovers an installed iPhone simulator, and pins workflow actions to commits. Hosted execution still needs verification.
+- The [public GitHub repository](https://github.com/tathagata/second-read) has Actions enabled. CI uses a supported macOS image, discovers an installed iPhone simulator, and pins workflow actions to commits.
 - Shared Xcode settings omit the developer team. Select your own team in Xcode for a device build.
 - The scanner checks tracked and unignored source without printing candidate values. Both provider sessions reject redirects, and OpenAI errors show the HTTP status without displaying response bodies.
-- Public reuse requires a license decision from the project owner. Enable GitHub private vulnerability reporting when the repository is set up.
+- GitHub private vulnerability reporting is enabled. Use the [private reporting form](https://github.com/tathagata/second-read/security/advisories/new). Public reuse requires a license decision from the project owner.
 
 ## Verified locally
 
